@@ -1,1 +1,0 @@
-ReForger is a tool derived from "Forger Patches Manager" that manages JSON mods with the custom .forger2 extension by applying patches to .forge files, which are generally used in games of the Assassin's Creed series. ReForger also has its own custom .reforger extension, which can be a simple mod or a packaged mod that is actually a zip file with a changed extension
